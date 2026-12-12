@@ -1,3 +1,4 @@
 Linux
 LibreOffice
 GIMP
+VLC Media Player
